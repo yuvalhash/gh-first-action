@@ -1,0 +1,11 @@
+name: my first workflow
+on: workflow_dispatch
+jobs: 
+    some_job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: greet_eveerybody
+              run: echo "Hello everybody :)"
+            - name: say_goodbye
+              run: echo "See you later aligators!"
+            
